@@ -22,8 +22,8 @@ Node.js version management: no subshells, no profile setup, no convoluted API, j
 
 ## Cheat Sheet
 
-### Package List 
-npm list
+1. Package List <br>
+`npm list`
 
-### Package List Global
-npm list -g --depth=0
+2. Package List Global <br>
+`npm list -g --depth=0`
