@@ -19,3 +19,11 @@ Switch out your node version and global npm install space in one command. Suppor
 ## n (nodejs version management)
 https://www.npmjs.com/package/n <br>
 Node.js version management: no subshells, no profile setup, no convoluted API, just simple.
+
+## Cheat Sheet
+
+### Package List 
+npm list
+
+### Package List Global
+npm list -g --depth=0
